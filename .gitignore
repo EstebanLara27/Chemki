@@ -1,0 +1,6 @@
+# recreated from npm by install.sh and build.sh
+chemki/web/vendor/
+node_modules/
+*.ankiaddon
+__pycache__/
+meta.json
