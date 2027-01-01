@@ -2,8 +2,8 @@
 # Builds chemki.ankiaddon for AnkiWeb, with ReShiki inside.
 # Usage: ./build.sh [folder where you ran npm install]
 set -euo pipefail
-NPM="${1:-$HOME/Rxnki/web}/node_modules/@ameyanagi"
 HERE="$(cd "$(dirname "$0")" && pwd)"
+NPM="${1:-$HERE/.deps}/node_modules/@ameyanagi"
 TMP="$(mktemp -d)"
 trap 'rm -rf "$TMP"' EXIT
 cp -r "$HERE/chemki/." "$TMP/"

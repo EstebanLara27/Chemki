@@ -4,3 +4,4 @@ node_modules/
 *.ankiaddon
 __pycache__/
 meta.json
+.deps/
