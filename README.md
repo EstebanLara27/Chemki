@@ -2,9 +2,16 @@
 
 
 <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="Logo/ChemkiLogoDark.png">
-    <img src="Logo/ChemkiLogoLight.png" alt="Chemki" width="400">
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="Logo/ChemkiLogoDark.png">
+  <img
+    src="Logo/ChemkiLogoLight.png"
+    alt="Chemki"
+    width="400">
 </picture>
+
+<p>&nbsp;</p>
 
 
 Draw and review chemical structures and reactions in Anki, using the
