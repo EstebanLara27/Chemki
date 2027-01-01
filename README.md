@@ -1,11 +1,11 @@
 # Chemki
 
-<h1 align="center">
-  <picture>
+
+<picture>
     <source media="(prefers-color-scheme: dark)" srcset="Logo/ChemkiLogoDark.png">
-    <img src="Logo/ChemkiLogoLight.png" alt="Chemki" width="420">
-  </picture>
-</h1>
+    <img src="Logo/ChemkiLogoLight.png" alt="Chemki" width="400">
+</picture>
+
 
 Draw and review chemical structures and reactions in Anki, using the
 [ReShiki](https://github.com/Ameyanagi/ReShiki) editor.
@@ -32,7 +32,8 @@ Draw and review chemical structures and reactions in Anki, using the
 ## Installation
 
 In Anki, open Tools → Add-ons → Get Add-ons, enter the code `1510209015`
-and restart Anki. ReShiki is included.
+and restart Anki. ReShiki is included. Or download `chemki.ankiaddon`, and load in 
+Tools → Add-ons → Install from file.
 
 ## Requirements
 
